@@ -1,0 +1,9 @@
+RUN BACKEND:
+cd medical-backend
+npm run dev
+
+
+RUN FRONTEND:
+
+cd medical-frontend
+npm start
